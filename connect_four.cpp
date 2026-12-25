@@ -250,6 +250,16 @@ int main(){
                 std::cin >> column;
                 column--;
 
+                do{
+                    cin >> column;
+                    column--;
+
+                    M.printMatrix();
+                    cout << "\n\n" << player << " 's turn." << endl;
+                    cout << "  In which column do you want to insert: ";
+                    
+                }while(column > 6 || column < 0);
+
                 row = M.value(column);
 
                 if (row != -1 && color % 2 == 0)
